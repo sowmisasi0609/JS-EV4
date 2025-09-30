@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration & Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Event Registration</h2>
+    <form id="bookingForm">
+        <label>Name:<input type="text" id="name" required></label><br><br>
+        <label>Email:<input type="email" id="email" required></label><br><br>
+        <label>Phone:<input type="tel" id="phone" required></label><br><br>
+        <label>Event Date:<input type="date" id="eventDate" required></label><br><br>
+        <fieldset>
+            <legend>Ticket Type</legend>
+            <label><input type="radio" name="ticketType" value="Regular" checked> Regular (₹500)</label><br><br>
+            <label><input type="radio" name="ticketType" value="VIP"> VIP (₹1000)</label><br><br>
+            <label><input type="radio" name="ticketType" value="Student"> Student (₹300)</label>
+        </fieldset><br>
+        <label>Number of Tickets:
+            <button type="button" id="decrease">-</button>
+            <input type="number" id="ticketCount" value="1" min="1">
+            <button type="button" id="increase">+</button>
+        </label>
+        <div id="totalPrice">Total Price: ₹500</div><br>
+        <button type="submit">Book Now</button>
+    </form>
+
+    <h2>Booking History</h2>
+    <ul id="bookingHistory"></ul>
+
+    <script src="event4.js"></script>
+</body>
+
+</html>
